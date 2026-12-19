@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f5ef" />
+    <title>Questions for an AI Researcher · College Session</title>
+    <meta
+      name="description"
+      content="A live college session question deck on AI research, open source, emerging ML fields, and the big questions worth asking."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div id="deck" class="deck deck--cover" data-slide="cover">
+      <div class="deck-progress" aria-hidden="true">
+        <div class="deck-progress-fill" id="progressFill"></div>
+      </div>
+
+      <header class="deck-top">
+        <button type="button" class="deck-brand" id="brandBtn" aria-label="Back to the first slide">
+          <span class="deck-brand-mark" aria-hidden="true">?</span>
+          <span class="deck-brand-copy">
+            <b>Researcher Session</b>
+            <small>College Edition</small>
+          </span>
+        </button>
+
+        <div class="deck-top-mid" aria-hidden="true">
+          <span class="deck-top-dot"></span>
+          <span id="sectionLabel">College Session</span>
+        </div>
+
+        <div class="deck-actions">
+          <button
+            type="button"
+            class="deck-pill-btn"
+            id="overviewBtn"
+            aria-label="Open slide overview"
+            aria-expanded="false"
+            title="Slide overview (O)"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="7" height="7" rx="1.6" />
+              <rect x="13.5" y="3.5" width="7" height="7" rx="1.6" />
+              <rect x="3.5" y="13.5" width="7" height="7" rx="1.6" />
+              <rect x="13.5" y="13.5" width="7" height="7" rx="1.6" />
+            </svg>
+            <span>Overview</span>
+          </button>
+          <button
+            type="button"
+            class="deck-icon-btn"
+            id="fullscreenBtn"
+            aria-label="Enter fullscreen"
+            title="Fullscreen (F)"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="deck-stage" id="stage" aria-label="Presentation slides">
+        <section class="deck-slide" id="slideRoot"></section>
+      </main>
+
+      <footer class="deck-footer">
+        <div class="deck-now">
+          <span class="deck-now-dot" aria-hidden="true"></span>
+          <span id="nowLabel">Questions for an AI Researcher</span>
+        </div>
+
+        <nav class="deck-nav" aria-label="Slide navigation">
+          <button
+            type="button"
+            class="deck-nav-btn"
+            id="prevBtn"
+            aria-label="Previous slide"
+            title="Previous slide (←)"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5m6-6-6 6 6 6" />
+            </svg>
+          </button>
+          <span class="deck-count" aria-hidden="true">
+            <b id="countCurrent">01</b> / <span id="countTotal">25</span>
+          </span>
+          <button
+            type="button"
+            class="deck-nav-btn"
+            id="nextBtn"
+            aria-label="Next slide"
+            title="Next slide (→)"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </button>
+        </nav>
+
+        <div class="deck-hint" aria-hidden="true">
+          <span class="deck-key">←</span>
+          <span class="deck-key">→</span>
+          <span>to move</span>
+          <span class="deck-key">F</span>
+          <span>fullscreen</span>
+        </div>
+      </footer>
+
+      <p class="deck-sr" id="live" aria-live="polite"></p>
+
+      <div
+        class="overview"
+        id="overview"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Slide overview"
+        hidden
+      >
+        <div class="overview-panel">
+          <div class="overview-head">
+            <div>
+              <p class="eyebrow">Overview</p>
+              <h2>Jump to a slide</h2>
+            </div>
+            <button
+              type="button"
+              class="deck-icon-btn"
+              id="overviewClose"
+              aria-label="Close slide overview"
+            >
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="m6 6 12 12M18 6 6 18" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="overview-grid" id="overviewGrid"></div>
+        </div>
+      </div>
+    </div>
+
+    <noscript>
+      <p style="position: fixed; inset: 0; display: grid; place-items: center; margin: 0; padding: 24px; background: #f7f5ef; color: #151515; font-family: system-ui, sans-serif; text-align: center">
+        This presentation needs JavaScript enabled to display the slides.
+      </p>
+    </noscript>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
